@@ -1,1 +1,0 @@
-# GULORY-BOT-XHL
